@@ -1,0 +1,27 @@
+    1  docker --version
+    2  docker login
+    3  pwd
+    4  ls
+    5  docker build -t bazilevskiyks/course-app:v2 -f homeworks/bazilevskiyKos/module-03/lesson-06/Dockerfile . 
+    6  docker images | grep bazilevskiyks
+    7  docker images bazilevskiyks/course-app
+    8  docker push bazilevskiyks/course-app:v2
+    9  ubectl cluster-info
+   10  kubectl cluster-info
+   11  kubectl apply -f deployment.yaml
+   12  kubectl apply -f ./homeworks/bazilevskiyKos/module-03/lesson-06/deployment.yaml 
+   13  kubectl apply -f ./homeworks/bazilevskiyKos/module-03/lesson-06/deployment.yaml 
+   14  kubectl apply -f ./homeworks/bazilevskiyKos/module-03/lesson-06/service.yaml 
+   15  kubectl get po
+   16  kubectl get svc
+   17  kubectl delete deployment course-app-deployment
+   18  kubectl get po
+   19  kubectl get svc
+   20  kubectl get deployments
+   21  kubectl get deployments -o wide
+   22  kubectl apply -f ./homeworks/bazilevskiyKos/module-03/lesson-06/deployment.yaml 
+   23  kubectl get deployments
+   24  kube get po
+   25  kubectl rollout status deployment/course-app
+   26  kubectl get deployments
+   27  history >> commandlogs02
